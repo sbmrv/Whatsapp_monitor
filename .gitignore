@@ -1,0 +1,9 @@
+# Dependencies
+/node_modules
+
+# Environment/Secrets
+.env
+
+# WhatsApp Web.js data (where session info is stored)
+.wwebjs_auth
+.wwebjs_cache
